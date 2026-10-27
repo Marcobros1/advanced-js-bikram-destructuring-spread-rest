@@ -109,14 +109,10 @@ countTheArgs("gato", "perro"); //2
 countTheArgs("gato", "perro", "pollo", "oso"); //4
 */
 
-// Rest (...args) deja los argumentos recibidos como array; recorremos ese array
-// contando uno a uno hasta devolver el total.
-function countTheArgs(...args){
-  let counter = 0;
-    for (const indice of args) {
-      counter ++;
-    }
-  return counter;
+// Rest (...args) deja los argumentos recibidos como array, así que length
+// devuelve directamente cuántos argumentos se han recibido.
+function countTheArgs(...args) {
+  return args.length;
 }
 
 console.log("7. countTheArgs('gato', 'perro') devuelve:", countTheArgs("gato", "perro"));
